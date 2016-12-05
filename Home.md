@@ -4,7 +4,7 @@
 
 ## Using VR to Represent and Explore Data
 
-See: DataVR.xyz
+See: http://DataVR.xyz
 
 ## Simulating Court Judgments in New Situations
 
