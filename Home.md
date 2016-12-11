@@ -6,6 +6,8 @@
 
 See: http://DataVR.xyz
 
+Projects/mithril.html
+
 ## Tools: A-Frame for Open-Web Browser-Based VR
 
 ## Applied Use Case Area: Exploring Legal Analytics
