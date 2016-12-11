@@ -9,6 +9,9 @@ Users need to select points in space and objects and/or ranges of space and/or s
 
 https://github.com/d3/d3-selection/blob/master/README.md#selection_attr
 
+## CSV
+https://github.com/d3/d3-request/blob/master/README.md#csv
+
 ## Axes
 
 Users need to situate data on some type of grid pattern with reference labels per axis (and legends - coming later)
