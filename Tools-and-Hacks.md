@@ -32,3 +32,11 @@ if (manName === "jerry") {
   console.log('man is not jerry');
 }
 ```
+
+#### To Hack Locally in Terminal
+
+cd [name of directory to go to] 
+
+python -m SimpleHTTPServer
+
+[open 0.0.0.0:8000 in a browser]
