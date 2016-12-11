@@ -14,3 +14,11 @@ https://github.com/d3/d3-selection/blob/master/README.md#selection_attr
 Users need to situate data on some type of grid pattern with reference labels per axis (and legends - coming later)
 
 https://github.com/d3/d3/blob/master/API.md#axes-d3-axis
+
+
+#### js
+if (manName === "bob") {
+  console.log('man is jerry');
+} else {
+  console.log('man is not jerry');
+}
