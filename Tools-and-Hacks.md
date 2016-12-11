@@ -1,0 +1,13 @@
+# D3 Integration with A-Frame
+
+## Selectors
+
+Users need to select points in space and objects and/or ranges of space and/or series of objects in order to explore data.
+
+https://github.com/d3/d3-selection/blob/master/README.md#selection_attr
+
+## Axes
+
+Users need to situate data on some type of grid pattern with reference labels per axis (and legends - coming later)
+
+https://github.com/d3/d3/blob/master/API.md#axes-d3-axis
