@@ -17,8 +17,10 @@ https://github.com/d3/d3/blob/master/API.md#axes-d3-axis
 
 
 #### js
-if (manName === "bob") {
+```
+if (manName === "jerry") {
   console.log('man is jerry');
 } else {
   console.log('man is not jerry');
 }
+```
