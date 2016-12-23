@@ -61,22 +61,23 @@ https://www.edutopia.org/blog/ar-apps-for-student-learning-monica-burns
 http://www.teachthought.com/the-future-of-learning/technology/32-augmented-reality-apps-for-the-classroom-from-edshelf/
 
 ### 5 Top Augmented Reality Apps for Education - Hongkiat
-http://www.hongkiat.com/blog/augmented-reality-apps-for-education/
-* How to Transform Your Classroom With Augmented Reality | EdSurge News
-* https://www.edsurge.com/news/2015-11-02-how-to-transform-your-classroom-with-augmented-reality
-* What is “Augmented Reality”?
-* How can I start using AR in my classroom?
-* And why exactly should I start doing this? It sounds like a lot of work.
-* What are the best AR apps and resources out there?
- - Popar Toys: This catalog of AR resources changes the way children read books, look at posters, or complete puzzles. (Basically, everything is an animated picture!) Enjoy their interactive books on Planets, Bugs, Dinosaurs, Safari, and Sea Life, or perhaps the interactive charts on Human Anatomy, Periodic Tables, World Maps, The Solar System and US Presidents.
- - Daqri: One of the leading augmented reality developers, Daqri is the creator of Daqri Studio--a truly creative tool for designing your own Augmented Reality projects. Science teachers, check out Anatomy 4D (which allows you to view 3-D images of the human body, and heart) and Elements 4D (which enhances a chemistry classroom by bringing the periodic table to life).
- - Quiver (formerly Colar) App: Quiver has different coloring pages from every subject area. When partnered with the app, the coloring pages come to life and have animated actions. For instance, students can create their own flag, and tie it to science and weather by controlling the wind. Or, check out a world map that shows day and night views of the world when activated with the app.
- - Chromville: Chromville’s science-based coloring pages ignite creativity in children through art, technology, and the eight multiple intelligences. The Chromville Visual App uses its characters to promote storytelling and features a classroom component that has coloring pages explaining the likes of the human body and parts of plant.
- - Fetch Lunch Rush: This fun PBS kids game app uses printable cards as augmented reality game pieces. In the game, kids help Ruff the Dog feed sushi to a movie crew by solving the math problems. Each game piece is a trigger image that comes to life when scanned.
- - STAR Augmented Reality Worksheets: With these interactive materials, the worksheet comes alive and transposes 3-dimensional models and video resources to reinforce content.
- - AugThat: Developed by a former teacher, AugThat creates augmented reality content for classrooms, specifically targeting students that fall through the cracks and aren’t engaged. They create animated lessons in a variety of formats, including 360-degree virtual environments and 3-dimensional experiences.
- - Two Guys and Some iPads: These sought-after keynote speakers and Augmented Reality gurus share various ways to incorporate Augmented Reality into the classroom and give practical examples of simple ways that teachers around the world are using AR.
+* http://www.hongkiat.com/blog/augmented-reality-apps-for-education/
 
+### How to Transform Your Classroom With Augmented Reality | EdSurge News
+* https://www.edsurge.com/news/2015-11-02-how-to-transform-your-classroom-with-augmented-reality
+
+> What is “Augmented Reality”?
+> How can I start using AR in my classroom?
+> And why exactly should I start doing this? It sounds like a lot of work.
+> What are the best AR apps and resources out there?
+>  - Popar Toys: This catalog of AR resources changes the way children read books, look at posters, or complete puzzles. (Basically, everything is an animated picture!) Enjoy their interactive books on Planets, Bugs, Dinosaurs, Safari, and Sea Life, or perhaps the interactive charts on Human Anatomy, Periodic Tables, World Maps, The Solar System and US Presidents.
+>  - Daqri: One of the leading augmented reality developers, Daqri is the creator of Daqri Studio--a truly creative tool for designing your own Augmented Reality projects. Science teachers, check out Anatomy 4D (which allows you to view 3-D images of the human body, and heart) and Elements 4D (which enhances a chemistry classroom by bringing the periodic table to life).
+>  - Quiver (formerly Colar) App: Quiver has different coloring pages from every subject area. When partnered with the app, the coloring pages come to life and have animated actions. For instance, students can create their own flag, and tie it to science and weather by controlling the wind. Or, check out a world map that shows day and night views of the world when activated with the app.
+>  - Chromville: Chromville’s science-based coloring pages ignite creativity in children through art, technology, and the eight multiple intelligences. The Chromville Visual App uses its characters to promote storytelling and features a classroom component that has coloring pages explaining the likes of the human body and parts of plant.
+>  - Fetch Lunch Rush: This fun PBS kids game app uses printable cards as augmented reality game pieces. In the game, kids help Ruff the Dog feed sushi to a movie crew by solving the math problems. Each game piece is a trigger image that comes to life when scanned.
+>  - STAR Augmented Reality Worksheets: With these interactive materials, the worksheet comes alive and transposes 3-dimensional models and video resources to reinforce content.
+>  - AugThat: Developed by a former teacher, AugThat creates augmented reality content for classrooms, specifically targeting students that fall through the cracks and aren’t engaged. They create animated lessons in a variety of formats, including 360-degree virtual environments and 3-dimensional experiences.
+>  - Two Guys and Some iPads: These sought-after keynote speakers and Augmented Reality gurus share various ways to incorporate Augmented Reality into the classroom and give practical examples of simple ways that teachers around the world are using AR.
 ### 6 Outstanding Augmented Reality Apps for Science Teachers ~ Educational Technology and Mobile Learning
 * http://www.educatorstechnology.com/2016/02/augmented-reality-apps-for-science-teachers.html
 
