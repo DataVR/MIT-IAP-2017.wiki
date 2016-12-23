@@ -108,37 +108,42 @@ http://www.teachthought.com/the-future-of-learning/technology/32-augmented-reali
 > * Barcy (Free): From the creators of Chromville comes Barcy, an AR app that explores water life and the water use.
 > * Chromville Science ($4.99): Chromville Science joins art, technology, science and the eight Multiple Intelligences, promoting the development of kid’s creativity and their motivation for the learning process according to their needs and preferences.
 > * Elements 4D (Free): AR Chemistry app that brings the elements to life. It includes lesson plans for all levels: elementary, intermediate, and high school.
-> * Anatomy 4D (Free): Bring the human body to life with this AR app. Have students learn about the different systems and human anatomy with this app.
-> * Arloon Geometry ($2.99): An amazing way to learn geometry! This app features 3D models with AR for most geometric shapes. By directly interacting with the figures, your students will improve their spatial visualization.
+> * Anatomy 4D (Free): Bring the human body to life with this AR app. Have students learn about the different systems and human anatomy with this app.    
+> * Arloon Geometry ($2.99): An amazing way to learn geometry! This app features 3D models with AR for most geometric shapes. By directly interacting with the figures, your students will improve their spatial visualization.    
 > * Arloon Mental Math ($2.99): Fun way for students to practice addition and subtraction without using paper.
-* Here are links where you can find more information about these apps:
->   - AR Flashcards: http://arflashcards.com/
->   - Chromvill: https://chromville.com/apps/
->   - Arloon: http://www.arloon.com/en/
->   - 4D apps: http://elements4d.daqri.com/ and Anatomy 4D
+* Here are links where you can find more information about these apps:    
+>   - AR Flashcards: http://arflashcards.com/    
+>   - Chromvill: https://chromville.com/apps/    
+>   - Arloon: http://www.arloon.com/en/    
+>   - 4D apps: http://elements4d.daqri.com/ and Anatomy 4D    
 
 
 ### 3 Free Virtual and Augmented Reality Apps for the Classroom | MindShift | KQED News
-* https://ww2.kqed.org/mindshift/2016/06/10/3-free-virtual-and-augmented-reality-apps-for-the-classroom/
->  * https://www.commonsense.org/education/app/elements-4d-by-daqri
->  * https://www.commonsense.org/education/app/aurasma
->  * https://www.commonsense.org/education/app/nyt-vr-virtual-reality-stories-from-the-nytimes
+* https://ww2.kqed.org/mindshift/2016/06/10/3-free-virtual-and-augmented-reality-apps-for-the-classroom   
+
+>  * https://www.commonsense.org/education/app/elements-4d-by-daqri    
+>  * https://www.commonsense.org/education/app/aurasma    
+>  * https://www.commonsense.org/education/app/nyt-vr-virtual-reality-stories-from-the-nytimes    
 
 
 ### This Mixed Reality Educational App Gives You X-Ray Goggles and Takes You Into the Human Body - UploadVR
 * http://uploadvr.com/curioscope-mixed-reality-educational-kickstarter/
 
 ### Virtual Reality for Education
+
 * http://virtualrealityforeducation.com/
->  * http://virtualrealityforeducation.com/virtual-reality-research/
->  * http://virtualrealityforeducation.com/google-cardboard-resources/
->  * http://virtualrealityforeducation.com/google-cardboard-vr-videos/
+
+>  * http://virtualrealityforeducation.com/virtual-reality-research   
+>  * http://virtualrealityforeducation.com/google-cardboard-resources    
+>  * http://virtualrealityforeducation.com/google-cardboard-vr-videos    
 
 ### Developing Mixed Reality Educational Applications: The Virtual Touch Toolkit. - PubMed - NCBI
 * https://www.ncbi.nlm.nih.gov/pubmed/26334275
 
 ### Mixed Reality @ Education: Multimedia Applications in Education Conference 
-http://mi-lab.org/files/publications/Haller%20-%20MApEC%202004%20-%20Mixed%20Reality%20@%20Education.pdf
+
+* http://mi-lab.org/files/publications/Haller%20-%20MApEC%202004%20-%20Mixed%20Reality%20@%20Education.pdf
+
 > "ABSTRACT: Augmented reality is a new way that augments virtual and artificial objects on the real
 environment. The aim of this paper is to show the integration of this technology in the
 education. Can we improve our lessons by using this technology or is it only a hype
@@ -146,6 +151,8 @@ and consequently worthless for us? Different examples using the AR approach will
 be presented. Finally, we show the advantages and disadvantages of this technology"
 
 ### Developing Mixed Reality Educational Applications: The Virtual Touch Toolkit 
+
 * [NOTE: This is an open access journal article]
-https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=4&ved=0ahUKEwjryonyhonRAhUC4oMKHQ70AaMQFggrMAM&url=http%3A%2F%2Fwww.mdpi.com%2F1424-8220%2F15%2F9%2F21760%2Fpdf&usg=AFQjCNGutZ0qPK25GPeeYvJfJrvSiTqXsA&sig2=VwsvU0J1wdscPPSgpqyaXg&bvm=bv.142059868,d.amc&cad=rja
+
+* https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=4&ved=0ahUKEwjryonyhonRAhUC4oMKHQ70AaMQFggrMAM&url=http%3A%2F%2Fwww.mdpi.com%2F1424-8220%2F15%2F9%2F21760%2Fpdf&usg=AFQjCNGutZ0qPK25GPeeYvJfJrvSiTqXsA&sig2=VwsvU0J1wdscPPSgpqyaXg&bvm=bv.142059868,d.amc&cad=rja
 https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=4&ved=0ahUKEwjryonyhonRAhUC4oMKHQ70AaMQFggrMAM&url=http%3A%2F%2Fwww.mdpi.com%2F1424-8220%2F15%2F9%2F21760%2Fpdf&usg=AFQjCNGutZ0qPK25GPeeYvJfJrvSiTqXsA&sig2=VwsvU0J1wdscPPSgpqyaXg&bvm=bv.142059868,d.amc&cad=rja
