@@ -2,14 +2,16 @@
 
 **Below is a largely uncurated, informal running list of links to examples, reviews, tools, scholarly articles and other relevant resources and materials**
 
-
+--------
 ### Education Applications in Reality Technology (MR, AR, VR)
 http://www.realitytechnologies.com/education
 
 
+--------
 ### 5 Top Augmented Reality Apps for Education - Hongkiat
 * http://www.hongkiat.com/blog/augmented-reality-apps-for-education/
 
+--------
 ### How to Transform Your Classroom With Augmented Reality | EdSurge News
 * https://www.edsurge.com/news/2015-11-02-how-to-transform-your-classroom-with-augmented-reality
 
@@ -27,6 +29,7 @@ http://www.realitytechnologies.com/education
 >  - AugThat: Developed by a former teacher, AugThat creates augmented reality content for classrooms, specifically targeting students that fall through the cracks and aren’t engaged. They create animated lessons in a variety of formats, including 360-degree virtual environments and 3-dimensional experiences.
 >  - Two Guys and Some iPads: These sought-after keynote speakers and Augmented Reality gurus share various ways to incorporate Augmented Reality into the classroom and give practical examples of simple ways that teachers around the world are using AR.
 
+--------
 ### 6 Outstanding Augmented Reality Apps for Science Teachers ~ Educational Technology and Mobile Learning
 * http://www.educatorstechnology.com/2016/02/augmented-reality-apps-for-science-teachers.html
 
@@ -43,10 +46,12 @@ http://www.realitytechnologies.com/education
 > * http://www.educatorstechnology.com/2014/05/the-best-augmented-reality-apps-for.html
 
 
+--------
 ### Augmented Reality for Education - Augment
 * http://www.augment.com/education/
 
 
+--------
 ### 9 Amazing Augmented Reality Apps for Teaching and Learning — Emerging Education Technologies   
 
 * http://www.emergingedtech.com/2015/11/augmented-reality-apps-teaching-learning-classroom  
@@ -68,6 +73,7 @@ http://www.realitytechnologies.com/education
 >   - 4D apps: http://elements4d.daqri.com/ and Anatomy 4D    
 
 
+--------
 ### 3 Free Virtual and Augmented Reality Apps for the Classroom | MindShift | KQED News
 * https://ww2.kqed.org/mindshift/2016/06/10/3-free-virtual-and-augmented-reality-apps-for-the-classroom   
 
@@ -76,9 +82,11 @@ http://www.realitytechnologies.com/education
 >  * https://www.commonsense.org/education/app/nyt-vr-virtual-reality-stories-from-the-nytimes    
 
 
+--------
 ### This Mixed Reality Educational App Gives You X-Ray Goggles and Takes You Into the Human Body - UploadVR
 * http://uploadvr.com/curioscope-mixed-reality-educational-kickstarter/
 
+--------
 ### Virtual Reality for Education
 
 * http://virtualrealityforeducation.com/
@@ -87,9 +95,11 @@ http://www.realitytechnologies.com/education
 >  * http://virtualrealityforeducation.com/google-cardboard-resources    
 >  * http://virtualrealityforeducation.com/google-cardboard-vr-videos    
 
+--------
 ### Developing Mixed Reality Educational Applications: The Virtual Touch Toolkit. - PubMed - NCBI
 * https://www.ncbi.nlm.nih.gov/pubmed/26334275
 
+--------
 ### Mixed Reality @ Education: Multimedia Applications in Education Conference 
 
 * http://mi-lab.org/files/publications/Haller%20-%20MApEC%202004%20-%20Mixed%20Reality%20@%20Education.pdf
@@ -100,6 +110,7 @@ education. Can we improve our lessons by using this technology or is it only a h
 and consequently worthless for us? Different examples using the AR approach will
 be presented. Finally, we show the advantages and disadvantages of this technology"
 
+--------
 ### Developing Mixed Reality Educational Applications: The Virtual Touch Toolkit 
 
 * [NOTE: This is an open access journal article]
@@ -107,56 +118,73 @@ be presented. Finally, we show the advantages and disadvantages of this technolo
 * https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=4&ved=0ahUKEwjryonyhonRAhUC4oMKHQ70AaMQFggrMAM&url=http%3A%2F%2Fwww.mdpi.com%2F1424-8220%2F15%2F9%2F21760%2Fpdf&usg=AFQjCNGutZ0qPK25GPeeYvJfJrvSiTqXsA&sig2=VwsvU0J1wdscPPSgpqyaXg&bvm=bv.142059868,d.amc&cad=rja
 https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=4&ved=0ahUKEwjryonyhonRAhUC4oMKHQ70AaMQFggrMAM&url=http%3A%2F%2Fwww.mdpi.com%2F1424-8220%2F15%2F9%2F21760%2Fpdf&usg=AFQjCNGutZ0qPK25GPeeYvJfJrvSiTqXsA&sig2=VwsvU0J1wdscPPSgpqyaXg&bvm=bv.142059868,d.amc&cad=rja
 
+--------
 ### The Top 10 Companies Working on Education in Virtual Reality and Augmented Reality | Touchstone Research
 https://touchstoneresearch.com/the-top-10-companies-working-on-education-in-virtual-reality-and-augmented-reality/
 
+--------
 ### ISTE | Reality revisited: Getting started with virtual reality in your classroom
 https://www.iste.org/explore/articleDetail?articleid=715&category=In-the-classroom
 
+--------
 ### 360° & VR for Education
 http://demo.thinglink.com/vr-edu
 
+--------
 ### Augmented and Virtual Reality - Kathy Schrock's Guide to Everything
 http://www.schrockguide.net/augmented-reality.html
 
+--------
 ### Using AR & VR For Education: An Interview with Kathy Schrock
 http://www.augment.com/blog/using-ar-vr-education-interview-kathy-schrock/
 
+--------
 ### Five Easy Steps to Teach With Virtual Reality Now | EdSurge News
 https://www.edsurge.com/news/2015-10-18-five-easy-ways-to-teach-with-virtual-reality-now
 
+--------
 ### Nearpod - Take your students on a virtual reality adventure
 https://nearpod.com/nearpod-vr
 
+--------
 ### April 2016: Virtual Reality in the Classroom | Discovery Education
 http://blog.discoveryeducation.com/blog/2016/04/01/virtualreality/
 
+--------
 ### Is VR Coming to a Classroom Near You? | the Learning Counsel
 http://thelearningcounsel.com/article/vr-coming-classroom-near-you
 
+--------
 ### 10+ virtual reality apps transforming education
 https://haptic.al/10-virtual-reality-apps-transforming-education-dc7586badb9a#.dp625jc4h
 
+--------
 ### The best educational VR apps for the Google Cardboard
 https://unimersiv.com/the-best-educational-vr-apps-for-the-google-cardboard-36/
 
+--------
 ### Top Educational Virtual Reality Apps
 https://virtualrealitypop.com/top-educational-virtual-reality-experiences-ae323d04951e#.rzwh2n8yw
 
+--------
 ### 7 Top Gear VR and Cardboard Educational Apps
 http://www.gearbrain.com/gear-vr-google-cardboard-education-teaching-learning-1836476732.html
 
+--------
 ### 32 Augmented Reality Apps for the Classroom
 http://www.teachthought.com/the-future-of-learning/technology/32-augmented-reality-apps-for-the-classroom-from-edshelf/
 
+--------
 ### Google Cardboard for Educators – Science Beyond the Boundaries
 http://www.sciencebeyond.org/cardboard/
 
 10 of the best virtual reality apps for your smartphone | Technology | The Guardian
 https://www.theguardian.com/technology/2016/jun/13/best-virtual-reality-apps-smartphone-iphone-android-vr
 
+--------
 ### 6 Exciting AR Apps for Student Learning | Edutopia
 https://www.edutopia.org/blog/ar-apps-for-student-learning-monica-burns
 
+--------
 ### 32 Augmented Reality Apps for the Classroom
 http://www.teachthought.com/the-future-of-learning/technology/32-augmented-reality-apps-for-the-classroom-from-edshelf/
