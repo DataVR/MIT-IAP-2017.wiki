@@ -79,15 +79,19 @@ http://www.hongkiat.com/blog/augmented-reality-apps-for-education/
 
 ### 6 Outstanding Augmented Reality Apps for Science Teachers ~ Educational Technology and Mobile Learning
 * http://www.educatorstechnology.com/2016/02/augmented-reality-apps-for-science-teachers.html
-> * 1- Anatomy  4D:‘Through this free app and a simple printed image, Anatomy 4D transports students, teachers, medical professionals, and anyone who wants to learn about the body into an interactive 4D experience of human anatomy. Visually stunning and completely interactive, Anatomy 4D uses augmented reality and other cutting edge technologies to create the perfect vehicle for 21st century education.’
-> * 2- Science AR:‘Science AR is the Augmented Reality App for schools. Makes the Science AR posters come alive. This App works in conjunction with the Science AR posters. Not in isolation.’
-> * 3- Zoo-AR: ‘Zoo-AR is an Augmented Reality application with a variety of animals and insects available for viewing in 3D. Simply download the correct markers and either print them out or view them on another device.’
-> * 4- Elements 4D: ‘Part educational story and part game, the Elements 4D app offers a new, fun way to experience augmented reality and learn about real-life chemistry.’
-> * 5- SkyView: ‘SkyView® brings stargazing to everyone. Simply point your iPhone, iPad, or iPod at the sky to identify stars, constellations, planets, satellites, and more!’
-> * 6- Spacecraft 3D: ‘NASA's Spacecraft 3D is an augmented reality (AR) application that lets you learn about and interact with a variety of spacecraft that are used to explore our solar system, study Earth, and observe the universe. Using a printed AR Target and the camera on your mobile device, you can get up close with these robotic explorers, see how they move, and learn about the engineering feats used to expand our knowledge and understanding of space.’
+
+> * 1 Anatomy  4D:‘Through this free app and a simple printed image, Anatomy 4D transports students, teachers, medical professionals, and anyone who wants to learn about the body into an interactive 4D experience of human anatomy. Visually stunning and completely interactive, Anatomy 4D uses augmented reality and other cutting edge technologies to create the perfect vehicle for 21st century education.’
+> * 2 Science AR:‘Science AR is the Augmented Reality App for schools. Makes the Science AR posters come alive. This App works in conjunction with the Science AR posters. Not in isolation.’
+> * 3 Zoo-AR: ‘Zoo-AR is an Augmented Reality application with a variety of animals and insects available for viewing in 3D. Simply download the correct markers and either print them out or view them on another device.’
+> * 4 Elements 4D: ‘Part educational story and part game, the Elements 4D app offers a new, fun way to experience augmented reality and learn about real-life chemistry.’
+> * 5 SkyView: ‘SkyView® brings stargazing to everyone. Simply point your iPhone, iPad, or iPod at the sky to identify stars, constellations, planets, satellites, and more!’
+> * 6 Spacecraft 3D: ‘NASA's Spacecraft 3D is an augmented reality (AR) application that lets you learn about and interact with a variety of spacecraft that are used to explore our solar system, study Earth, and observe the universe. Using a printed AR Target and the camera on your mobile device, you can get up close with these robotic explorers, see how they move, and learn about the engineering feats used to expand our knowledge and understanding of space.’
+
 * 2014 educatorstechnology.com article from on same topic:
+
 > * The Best Augmented Reality Apps for Teachers ~ Educational Technology and Mobile Learning
 > * http://www.educatorstechnology.com/2014/05/the-best-augmented-reality-apps-for.html
+
 
 ### Augmented Reality for Education - Augment
 * http://www.augment.com/education/
