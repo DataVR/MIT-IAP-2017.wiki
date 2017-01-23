@@ -1,5 +1,6 @@
 Pragmatic Realism in VR Visualizations of Data
 There is a plethora of information about data visualization and as many ways to visualize as one might imagine. Both good and bad methods. 
+
 There are many sources of open source data and data visualization:
 Just a couple websites are:
 •	Big Data: 20 Free Big Data Sources Everyone Should Know 
@@ -8,11 +9,13 @@ o	http://www.smartdatacollective.com/bernardmarr/235366/big-data-20-free-big-dat
 o	www.Data.gov 
 •	Global open data on businnesses at NYU
 o	http://www.opendata500.com/ 
+
 Data visualization websites:
 •	Github D3 gallery 
 o	https://github.com/d3/d3/wiki/Gallery 
 o	The UCLA Statistical online computational resource
 	 http://socr.ucla.edu/ 
+
 Big data is really at the heart of what business wants to understand and to be able to act on.
 •	Walmart has built a data analytics center to handle analyze and take action based on 40 petabytes of data coming from 20,000 stores in 28 countries.
 o	http://www.forbes.com/sites/bernardmarr/2017/01/23/really-big-data-at-walmart-real-time-insights-from-their-40-petabyte-data-cloud/#7d19a0352cc5
